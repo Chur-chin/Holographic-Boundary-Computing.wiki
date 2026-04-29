@@ -28,3 +28,4 @@ U.S. Research Pipeline: Partnering with premier U.S. academic labs for device pr
 
 Knowledge Dissemination: Consolidating a massive dataset from 200+ prior studies into an Open Access Data Repository to accelerate neuro-medical AI research.
 [wavephysai-merged-proposal-v2.pptx](https://github.com/user-attachments/files/27185856/wavephysai-merged-proposal-v2.pptx)
+"This project aims to reorganize and validate historical experimental data to build a foundation for WavePhysAI"
