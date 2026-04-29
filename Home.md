@@ -13,6 +13,7 @@ Robust Software Assets: 15 proprietary applications and a comprehensive GitHub c
 
 3. Advanced Fabrication Strategy (The "Above-Water" Bridge)
 To overcome the limitations of traditional nano-fabrication in aqueous environments, WavePhysAI introduces a unique I/O Cell Geometry:
+[wavephysai-merged-proposal-v2.pptx](https://github.com/user-attachments/files/27185851/wavephysai-merged-proposal-v2.pptx)
 
 Suspended hBN Platform: Keeps graphene contacts and the main device body in a dry, stable environment above the water line.
 
@@ -26,3 +27,4 @@ Funding & Collaboration: Securing Google AI for Science grants to bridge the gap
 U.S. Research Pipeline: Partnering with premier U.S. academic labs for device prototyping and experimental verification of wave-mixing logic gates.
 
 Knowledge Dissemination: Consolidating a massive dataset from 200+ prior studies into an Open Access Data Repository to accelerate neuro-medical AI research.
+[wavephysai-merged-proposal-v2.pptx](https://github.com/user-attachments/files/27185856/wavephysai-merged-proposal-v2.pptx)
