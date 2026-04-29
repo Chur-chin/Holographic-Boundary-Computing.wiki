@@ -1,4 +1,10 @@
-WavePhysAI: Attojoule-scale Neuromorphic Computing via Graphene–hBN Möbius Topology
+## 🔗 Live Implementation & Originality Proof
+To ensure the priority of our unique architectural logic, we provide direct access to the functional Adaptive AI applications. These tools demonstrate the 'Möbius-based Non-linear Wave Mixing' in real-time.
+
+* **[Core Adaptive Engine]**: [https://moirewave-compute-tpotaoai121633353.adaptive.ai/] - Real-time biomorphic oscillation visualizer.
+* **[Serpentine Waveguide Simulator]**: [https://lovable.dev/projects/c76777cb-f125-42cc-80ca-4f48cdbde91f] - Signal delay and phase-shift analysis.
+
+> *Note: These applications represent the original IP of WavePhysAI, developed to bridge the gap between theoretical physics and hardware-level AI.*WavePhysAI: Attojoule-scale Neuromorphic Computing via Graphene–hBN Möbius Topology
 1. Executive Summary
 WavePhysAI is a next-generation biomorphic computing architecture designed to transcend the Von Neumann bottleneck. By integrating Graphene–hBN Serpentine Waveguides with Möbius Boundary Conditions, this project achieves non-linear wave mixing for high-efficiency neuromorphic processing at the attojoule scale.
 
