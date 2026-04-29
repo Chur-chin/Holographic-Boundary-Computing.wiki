@@ -28,4 +28,9 @@ U.S. Research Pipeline: Partnering with premier U.S. academic labs for device pr
 
 Knowledge Dissemination: Consolidating a massive dataset from 200+ prior studies into an Open Access Data Repository to accelerate neuro-medical AI research.
 [wavephysai-merged-proposal-v2.pptx](https://github.com/user-attachments/files/27185856/wavephysai-merged-proposal-v2.pptx)
+## 🚀 Interactive Demo
+Experience the adaptive logic of WavePhysAI through our web-based interface. 
+This application demonstrates real-time wave-mixing simulations and topological signal processing.
+
+[▶️ Execute Adaptive AI App (Web Version)](https://your-app-url.com)
 "This project aims to reorganize and validate historical experimental data to build a foundation for WavePhysAI"
